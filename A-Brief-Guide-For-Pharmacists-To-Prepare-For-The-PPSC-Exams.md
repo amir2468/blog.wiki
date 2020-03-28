@@ -1,4 +1,4 @@
-![](https://images.app.goo.gl/vnJhawNzkqmHqvCT8)
+![](https://thecsspoint.com/wp-content/uploads/2019/11/01-31.jpg)
 
 If you are aiming to excel your career in the pharmacy, here we will guide you about the test that will be conducted by the PPSC. It is fortunate for all of the Pharmacists who have recently obtained their Pharm D degree, and now they are working with some private organizations to earn their experience.
 
