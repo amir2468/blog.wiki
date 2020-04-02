@@ -44,7 +44,7 @@ Let us talk about the hullabaloo some biggest and rapidly expanding and growing 
 
 **Shoppingum**
 
-Whether it is about best kitchenware or up to date gadgets and technological inventions or about the best makeup products in town or a new home appliance to replace your previous one SHOPPINGUM provides you with all of these. Not only SHOPPINGUM has this, but SHOPPINGUM comes with easy availability and accessibility.
+Whether it is about best kitchenware or up to date gadgets and technological inventions or about the best makeup products in town or a new home appliance to replace your previous one [SHOPPINGUM](SHOPPINGUM) provides you with all of these. Not only SHOPPINGUM has this, but SHOPPINGUM comes with easy availability and accessibility.
 
 You don’t have to scroll pages after pages to get to your desired products. Just one click would do the magic.
 
